@@ -1,0 +1,102 @@
+{
+  "sections": [
+    {
+      "id": "journey_awareness_decision",
+      "title": "Journey – Conocimiento de la UC / Decisión de compra",
+      "questions": [
+        "¿Cómo te enteraste de la UC? ¿Qué te llamó la atención? ¿Tuviste alguna duda? ¿Cuáles fueron?",
+        "¿Contemplaste otras opciones? ¿Cuáles?",
+        "¿Qué te animó a decidirte por nosotros?",
+        "¿Fue una decisión que tomaste por tu cuenta o fue algo más familiar?",
+        "¿Cómo elegiste la carrera a estudiar? ¿Te informaste en qué consistía? ¿Cómo lo hiciste?"
+      ]
+    },
+    {
+      "id": "journey_application_enrollment",
+      "title": "Journey – Postulación / Matrícula",
+      "questions": [
+        "Una vez que decidiste ingresar a UC, ¿recuerdas qué hiciste?",
+        "¿Cómo fue tu proceso de postulación?",
+        "¿Te acuerdas de los requisitos? ¿Qué te parecieron?",
+        "¿Y tu matrícula? ¿Qué recuerdas de ese momento?",
+        "¿Tuviste alguna duda o dificultad? Cuéntame sobre eso.",
+        "¿Te sentiste acompañado? ¿Por qué?"
+      ]
+    },
+    {
+      "id": "journey_transition_first_moments",
+      "title": "Journey – Transición / Primeros momentos",
+      "questions": [
+        "¿Recuerdas si se comunicaron contigo luego de matricularte? ¿Cómo fue? ¿A través de qué medio?",
+        "¿Tuviste una bienvenida? Cuéntame sobre eso. ¿Qué es lo que más recuerdas? ¿Por qué?",
+        "¿Te presentaron a tu mentor? ¿Cómo se comunicó contigo?",
+        "Al inicio de tu vida universitaria, ¿cuáles fueron los principales desafíos que enfrentaste? Esto puede ser a nivel académico, personal, transporte, social.",
+        "¿Qué recursos utilizaste? ¿Cómo manejaste esta situación?",
+        "¿En algún momento te sentiste estresado(a), frustrado(a) o solo(a)? ¿Qué piensas que lo causó?",
+        "¿Recuerdas tus primeras clases? ¿Cómo fueron?",
+        "¿Y la relación con tus compañeros(as)? ¿Cómo fue?",
+        "¿Tuviste trabajos grupales? ¿Cómo se formaron esos grupos?"
+      ]
+    },
+    {
+      "id": "academic_life",
+      "title": "Vida Académica",
+      "questions": [
+        "En general, ¿qué diferencias has encontrado entre tus clases actuales y las del colegio? En cuanto a la carga, la relación con el docente, las exigencias.",
+        "¿Qué es lo que más te gusta de tus clases? ¿Por qué? ¿Y lo que menos te gusta?",
+        "¿Cuáles son las más grandes dificultades que has encontrado respecto a tus clases?",
+        "¿Qué recursos te da la universidad para manejar estas dificultades? ¿Has usado alguno de estos servicios? Cuéntame por qué sí o por qué no.",
+        "Si pudieses cambiar algo de tus clases, ¿qué harías? ¿Por qué?"
+      ]
+    },
+    {
+      "id": "services_cas",
+      "title": "Servicios – CAS",
+      "questions": [
+        "¿Recuerdas algún trámite que hayas hecho? ¿Cómo fue el proceso?",
+        "¿Qué canal utilizaste?",
+        "¿Cuánto demoraron en responderte?",
+        "¿La respuesta fue lo que esperaste? ¿Por qué?",
+        "Si pudieses mejorar algo, ¿qué harías?"
+      ]
+    },
+    {
+      "id": "services_wellbeing",
+      "title": "Servicios – Bienestar",
+      "questions": [
+        "¿Has tenido algún problema o dificultad personal que haya afectado tu vida en la universidad?",
+        "¿Acudiste a la universidad para solucionarlo?",
+        "Si es que tuvieses alguna dificultad en la universidad, ¿sabrías a quién acudir?",
+        "¿Por qué medio lo contactarías? ¿Cómo esperarías que te ayuden?"
+      ]
+    },
+    {
+      "id": "extracurriculars",
+      "title": "Actividades Extracurriculares",
+      "questions": [
+        "¿Practicas actividades extracurriculares en la universidad? ¿Cuáles? ¿Cómo las realizas?",
+        "¿Qué actividades te gustaría que tenga la Universidad que actualmente no tiene?"
+      ]
+    },
+    {
+      "id": "general_experience",
+      "title": "Experiencia General",
+      "questions": [
+        "¿Tenías expectativas antes de ingresar? ¿Las hemos cumplido? ¿Por qué?",
+        "En todo el tiempo que tienes en la UC, ¿cuál(es) ha(n) sido los momentos más significativos o memorables hasta ahora? Pueden ser positivos, desafiantes, o incluso sorprendentes.",
+        "En algún momento de tu vida universitaria, ¿pensaste en dejar la universidad? ¿Qué te llevó a pensar de esa manera? ¿Qué fue lo que te hizo decidir quedarte?",
+        "¿Te preocupa algo de cara al futuro? ¿Hay algún reto que sientes que tienes que superar? ¿Cuál es?"
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Despedida y Cierre",
+      "questions": [
+        "Hemos explorado en profundidad tu journey a lo largo de tu tiempo en la universidad. ¿Hay algo que te gustaría agregar?",
+        "¿Te gustaría añadir algún consejo final que le darías a la universidad para mejorar la experiencia de los estudiantes?",
+        "Muchas gracias por tu tiempo y por compartir tus valiosas experiencias. Tu perspectiva es fundamental para nuestra investigación...",
+        "Te agradecemos nuevamente y te deseamos mucho éxito en lo que queda de tu carrera y en tu futuro profesional."
+      ]
+    }
+  ]
+}

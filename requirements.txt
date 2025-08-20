@@ -1,0 +1,5 @@
+# Python dependencies for the project
+# Add your project dependencies here, for example:
+# flask==2.3.3
+openai>=1.0.0
+python-dateutil>=2.8.0
